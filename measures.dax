@@ -1,0 +1,20 @@
+-- Add each measure separately to the Sales table in Power BI Desktop.
+Total Sales = SUM(Sales[Sales])
+
+Total Profit = SUM(Sales[Profit])
+
+Average Discount = AVERAGE(Sales[Discount])
+
+Profit Margin = DIVIDE([Total Profit], [Total Sales])
+
+Region Sales % =
+DIVIDE(
+    [Total Sales],
+    CALCULATE([Total Sales], ALLSELECTED(Sales[Region]))
+)
+
+Category Sales % =
+DIVIDE(
+    [Total Sales],
+    CALCULATE([Total Sales], ALLSELECTED(Sales[Category]))
+)

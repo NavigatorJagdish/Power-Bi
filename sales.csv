@@ -1,0 +1,13 @@
+OrderID,OrderDate,Region,Category,SubCategory,Sales,Profit,Discount
+S001,2024-01-05,North,Technology,Accessories,240,72,0.05
+S002,2024-01-12,South,Furniture,Chairs,520,52,0.10
+S003,2024-01-21,West,Office Supplies,Paper,120,24,0.00
+S004,2024-02-03,East,Technology,Phones,760,114,0.05
+S005,2024-02-09,South,Furniture,Tables,340,-34,0.20
+S006,2024-02-14,North,Office Supplies,Storage,210,42,0.05
+S007,2024-02-28,West,Technology,Accessories,280,56,0.10
+S008,2024-03-01,East,Furniture,Chairs,460,46,0.15
+S009,2024-03-07,North,Technology,Phones,680,102,0.05
+S010,2024-03-13,West,Furniture,Tables,300,-15,0.15
+S011,2024-03-19,South,Office Supplies,Paper,160,32,0.00
+S012,2024-03-25,East,Office Supplies,Storage,230,46,0.10
